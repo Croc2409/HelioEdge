@@ -8,6 +8,10 @@ PyTorch implementation and ablation study of **EdgeAttNet** (from-scratch U-Net 
 - **Barb-Sensitive Evaluation:** Computes global `IoU`, `Precision`, `Recall`, `Hit/Miss Rate`, `AP@IoU`, and contour-based **Multiscale IoU (MIoU)**, plus validation-only threshold selection.
 - **Result:** Outperforms pretrained ResNet34 U-Net baselines (`IoU 0.4865 → 0.5143`, `MIoU 0.7362 → 0.8144`, `AP@0.30 0.8605 → 0.9012`).
 
+## Architecture
+
+![EdgeAttNet Architecture](assets/edgeattnet_architecture.png)
+
 ## Qualitative Predictions
 
 ![Sample 0](assets/prediction_sample_0.png)

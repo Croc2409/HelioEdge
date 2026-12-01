@@ -35,6 +35,8 @@ Implemented completely from scratch in PyTorch (**22,657,867** trainable paramet
 1. **Edge Prior Module:** Applies a $3 \times 3$ convolution + sigmoid directly on the raw $512 \times 512$ grayscale input to extract a learned edge prior, bilinearly downsamples it to the bottleneck spatial resolution, and projects it via $1 \times 1$ convolution to flattened edge tokens $E'$.
 2. **Edge-Guided Multi-Head Self-Attention (EG-MHSA):** Two stacked 4-head attention blocks at the bottleneck compute queries and keys from $x + E'$ while keeping values as pure visual features $V(x)$, steering spatial attention toward thin filament barbs at maximum compression.
 
+![EdgeAttNet Architecture](../assets/edgeattnet_architecture.png)
+
 ---
 
 ## 4. Quantitative & Qualitative Results
