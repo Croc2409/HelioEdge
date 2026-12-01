@@ -47,8 +47,9 @@ HelioEdge/
 
 ## Dataset Setup
 
-1. Download **MAGFiLO** (*Ahmadzadeh et al., Scientific Data, 2024*, `https://doi.org/10.1038/s41597-024-03876-y`) and the preprocessed H$\alpha$ images from the EdgeAttNet repository (*Solomon et al., 2025*).
-2. Place them under `dataverse_files/`:
+1. **MAGFiLO Annotations (`magfilo_2024_v1.0.json`):** Download from the [MAGFiLO Harvard Dataverse repository](https://doi.org/10.7910/DVN/J6JNVK) (*Ahmadzadeh et al., Scientific Data, 2024*, [Paper DOI](https://doi.org/10.1038/s41597-024-03876-y)), containing 10,244 manually annotated solar filaments across 1,593 full-disk GONG H$\alpha$ observations.
+2. **Preprocessed H$\alpha$ Images (`processed-H-alpha/`):** Obtain the preprocessed dataset released in the [EdgeAttNet repository](https://github.com/dasjar/EdgeAttNet) (*Solomon et al., 2025*, [arXiv:2509.02964](https://arxiv.org/abs/2509.02964)).
+3. Place both under `dataverse_files/`:
    ```text
    dataverse_files/
    ├── magfilo_2024_v1.0.json

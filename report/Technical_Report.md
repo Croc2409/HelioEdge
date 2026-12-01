@@ -11,7 +11,7 @@ Solar filaments appear in ground-based H$\alpha$ observations as dark, elongated
 
 ## 2. Dataset & Preprocessing
 
-We use the **MAGFiLO** dataset (Ahmadzadeh et al., *Scientific Data*, 2024; `https://doi.org/10.1038/s41597-024-03876-y`), consisting of **1,593** full-disk H$\alpha$ observations with **10,244** manually annotated filament polygons from the Global Oscillation Network Group (GONG).
+We use the **MAGFiLO** dataset (Ahmadzadeh et al., *Scientific Data*, 2024; [Paper DOI](https://doi.org/10.1038/s41597-024-03876-y); [Harvard Dataverse `10.7910/DVN/J6JNVK`](https://doi.org/10.7910/DVN/J6JNVK)), consisting of **1,593** full-disk H$\alpha$ observations with **10,244** manually annotated filament polygons from the Global Oscillation Network Group (GONG), paired with the preprocessed H$\alpha$ imagery released by EdgeAttNet (Solomon et al., 2025; [arXiv:2509.02964](https://arxiv.org/abs/2509.02964); [GitHub](https://github.com/dasjar/EdgeAttNet)).
 
 - **Leakage-Free Photo-Grouped Splitting:** Of the 1,593 entries in MAGFiLO, **1,439** have at least one filament annotation, spanning **887–958** unique physical observations (some observations carry multiple independent annotations). Polygon masks are rasterized via `pycocotools`, and train/validation/test splits (**621 / 133 / 133** unique photos → **1,010 / 222 / 207** samples) are grouped by underlying photo `file_name` so the same observation never spans multiple splits.
 - **Image Preprocessing:** Following EdgeAttNet (Solomon et al., 2025), observations are preprocessed with normalization, Hough-circle solar disk detection, radial limb-darkening flattening, Gaussian smoothing, CLAHE contrast enhancement, and off-disk zeroing, resized to $512 \times 512$ and scaled to $[-1, 1]$.
